@@ -1,6 +1,6 @@
 ## Step 1
 Download OpenCV from [here](http://opencv.org/downloads.html)  
-
+![image](http://github.com/Austinsuyoyo/GeneticAlgorithm_TSP_Visualization/raw/master/img/1.PNG)
 OpenCV 3.0 Support
 * x86 VC11 VC12
 * x64 VC11 VC12  
